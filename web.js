@@ -114,7 +114,7 @@ document.addEventListener('visibilitychange', () => { last = 0; if (document.hid
 // ---------- 开场 ----------
 $('home').style.backgroundImage = `url(${ART.keyart})`;
 $('begin').onclick = () => {
-  if (touch) app.requestFullscreen?.().then(() => screen.orientation.lock?.('landscape')).catch(() => {}); // 苹果手机不支持，靠上面的旋转
+  if (touch) document.documentElement.requestFullscreen?.().then(() => screen.orientation.lock?.('landscape')).catch(() => {}); // 要对整页全屏：对 app 全屏会冲掉旋转。苹果手机不支持，靠旋转
   ac = new AudioContext(); bus = ac.createGain(); bus.gain.value = .3; bus.connect(ac.destination); ac.resume();
   $('home').remove(); pick(location.hash.slice(1) || 'jingguang'); $('tip').textContent = touch ? '拖动画面转视角，双指缩放' : '拖动画面转视角，滚轮缩放'; $('tip').hidden = false; setTimeout(() => $('tip').hidden = true, 6000); requestAnimationFrame(loop);
 };
