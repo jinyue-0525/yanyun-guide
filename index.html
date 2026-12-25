@@ -52,6 +52,9 @@ button:active{transform:scale(.96)}
 #home p{margin:6px 0 0;font-size:16px;text-shadow:0 0 6px #160a10,0 0 6px #160a10}
 #home button{min-width:210px;min-height:62px;font-size:23px;background:#c8321f;border:3px solid var(--paper);border-radius:34px;box-shadow:0 6px 26px rgba(0,0,0,.55);position:relative;overflow:hidden}
 #home button::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.45);transform-origin:right;transform:scaleX(calc(1 - var(--k,0)))}#home button span{position:relative}
+.embed:not(.rot){--b:calc(env(safe-area-inset-bottom,0px) + 2vw)}
+.embed:not(.rot) #act{right:19.5vw}.embed:not(.rot) #cap{left:43%;max-width:calc(81vw - 330px)}.embed:not(.rot) #tip{left:43%}
+.embed.rot #menu{font-size:0;gap:0}.embed.rot #name{font-size:28px}
 @media(min-width:1100px) and (min-height:640px){#say{font-size:27px}#name{font-size:46px}.grid{gap:10px}.grid button{min-height:62px;font-size:19px}#sheet{padding-left:8vw;padding-right:8vw;gap:18px}#sheet h2{font-size:36px}#pips i{width:44px}}
 @media(prefers-reduced-motion:reduce){#act .go{animation:none;border-color:var(--gold)}}
 </style></head><body>
@@ -67,5 +70,5 @@ button:active{transform:scale(.96)}
 <div id="sheet" hidden><button id="shut">关闭</button><h2>老一 妙算</h2><div class="grid"></div><h2>老二 温无名</h2><div class="grid b2"></div></div>
 <div id="home"><div><h1>十人本机制</h1><p>先看演示，再自己上手练</p></div><div><button id="begin" disabled><span>加载中</span></button><p style="font-size:12px;opacity:.8">玩家自制教学，非官方</p></div></div>
 </div>
-<script src="art.js?v=4fe34e43"></script><script src="voice/dur.js?v=4fe34e43"></script><script src="engine.js?v=4fe34e43"></script><script src="scenes.js?v=4fe34e43"></script><script src="play.js?v=4fe34e43"></script><script src="web.js?v=4fe34e43"></script>
+<script src="art.js?v=6a4bff19"></script><script src="voice/dur.js?v=6a4bff19"></script><script src="engine.js?v=6a4bff19"></script><script src="scenes.js?v=6a4bff19"></script><script src="play.js?v=6a4bff19"></script><script src="web.js?v=6a4bff19"></script>
 </body></html>

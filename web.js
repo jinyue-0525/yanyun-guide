@@ -11,8 +11,9 @@ const bold = s => s.split('*').map((p, i) => i % 2 ? `<b>${p}</b>` : p).join('')
 function layout() { // 手机竖着拿时把整个界面转 90 度，方向锁定也能横着看
   const w = innerWidth, h = innerHeight; rot = touch && h > w; W = rot ? h : w; H = rot ? w : h;
   app.style.width = W + 'px'; app.style.height = H + 'px'; app.style.transform = rot ? `translateX(${w}px) rotate(90deg)` : ''; document.documentElement.classList.toggle('rot', rot);
+  document.documentElement.classList.toggle('embed', touch && window.top !== window && !document.fullscreenElement); // 魔搭把网页嵌在它的页面里，右侧有浮标；全屏后浮标消失
 }
-addEventListener('resize', layout); layout();
+addEventListener('resize', layout); document.addEventListener('fullscreenchange', layout); layout();
 const local = e => rot ? [e.clientY, innerWidth - e.clientX] : [e.clientX, e.clientY];
 
 // ---------- 镜头 ----------
